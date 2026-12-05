@@ -128,14 +128,25 @@ Permutation importance reflects model reliance on individual predictors rather t
 
 ## Visualizations
 
-The accompanying Jupyter Notebook includes:
+### 1. Initial vs. Tuned Model Performance
 
-- Cancer-type distributions and recorded PFI event proportions
-- Initial versus tuned model F1-score comparisons
-- Random Forest confusion matrix comparisons
-- Precision-recall curves
-- Classification threshold analysis
-- Permutation feature importance with variability estimates
+![Initial vs. Tuned F1-Scores](images/f1_score_comparison.png)
+
+*All three models demonstrated improvements in F1-score following hyperparameter optimization and revised preprocessing, with Random Forest showing the largest improvement.*
+
+### 2. Random Forest Classification Performance
+
+![Random Forest Confusion Matrix Comparison](images/random_forest_confusion_matrices.png)
+
+*The tuned Random Forest identified 22 additional recorded PFI events, increasing recall from 37.9% to 71.2%, although this came at the expense of increased false positives.*
+
+### 3. Permutation Feature Importance
+
+![Permutation Feature Importance](images/permutation_feature_importance.png)
+
+*Cancer type emerged as the most influential predictor, followed by pathologic tumor stage. Error bars represent one standard deviation across 20 permutations.*
+
+Additional visualizations, including exploratory data analysis, precision-recall curves, and classification threshold analysis, are available in the complete notebook.
 
 [View the Complete Analysis Notebook](AYA_PFI_Machine_Learning.ipynb)
 
@@ -169,6 +180,7 @@ This project is exploratory and educational. It is not intended for clinical dec
 - `README.md` — Project overview and documentation
 - `requirements.txt` — Python package dependencies
 - `.gitignore` — Repository exclusion rules
+- `images/` — Selected visualizations from the machine learning analysis
 
 ## Reproducing the Analysis
 
